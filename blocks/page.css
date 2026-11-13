@@ -1,0 +1,55 @@
+:root {
+  --cream: #f1f6fb;
+  --paper: #ffffff;
+  --ink: #263747;
+  --olive: #527493;
+  --sage: #dce9f4;
+  --gold: #91b5d2;
+  --muted: #687d8e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Montserrat, Arial, sans-serif;
+  font-weight: 300;
+}
+
+a {
+  color: inherit;
+}
+
+.text--serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.music-button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  padding: 12px 18px;
+  border: 1px solid #91b5d2;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #527493;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(38, 55, 71, 0.12);
+  transition: all 0.3s ease;
+}
+
+.music-button:hover {
+  background: #e0ebf5;
+  transform: translateY(-2px);
+}

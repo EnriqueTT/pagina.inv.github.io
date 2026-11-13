@@ -1,85 +1,6 @@
-:root {
-  --cream: #f1f6fb;
-  --paper: #ffffff;
-  --ink: #263747;
-  --olive: #527493;
-  --sage: #dce9f4;
-  --gold: #91b5d2;
-  --muted: #687d8e;
-}
-* {
-  box-sizing: border-box;
-}
-html {
-  scroll-behavior: smooth;
-}
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: Montserrat, Arial, sans-serif;
-  font-weight: 300;
-}
-a {
-  color: inherit;
-}
-.text--serif {
-  font-family: "Cormorant Garamond", Georgia, serif;
-}
-.hero {
-  min-height: 100svh;
-  position: relative;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  color: white;
-  background:
-    linear-gradient(180deg, rgba(23, 29, 22, 0.18), rgba(23, 29, 22, 0.52)),
-    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=85")
-      center/cover;
-}
-.hero:after {
-  content: "";
-  position: absolute;
-  inset: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  pointer-events: none;
-}
-.hero__content {
-  position: relative;
-  z-index: 1;
-  padding: 40px 22px;
-}
-.hero__eyebrow {
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  font-size: 0.72rem;
-}
-.hero h1 {
-  font-size: clamp(4rem, 11vw, 8.6rem);
-  line-height: 0.82;
-  font-weight: 400;
-  margin: 32px 0 26px;
-}
-.hero__amp {
-  font-style: italic;
-  color: #e7d8b8;
-}
-.hero__date {
-  letter-spacing: 0.24em;
-  font-size: 0.83rem;
-  text-transform: uppercase;
-}
-.hero__scroll-note {
-  position: absolute;
-  bottom: 38px;
-  left: 0;
-  right: 0;
-  letter-spacing: 0.2em;
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  z-index: 1;
-}
+@import url("../blocks/page.css");
+@import url("../blocks/header.css");
+
 .section {
   padding: 92px 22px;
   text-align: center;
@@ -591,26 +512,4 @@ a.gifts__option:hover {
   .gifts__copy strong {
     font-size: 1.35rem;
   }
-}
-
-.music-button {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 1000;
-  padding: 12px 18px;
-  border: 1px solid #91b5d2;
-  border-radius: 30px;
-  background: #ffffff;
-  color: #527493;
-  font-family: inherit;
-  font-size: 13px;
-  cursor: pointer;
-  box-shadow: 0 4px 14px rgba(38, 55, 71, 0.12);
-  transition: all 0.3s ease;
-}
-
-.music-button:hover {
-  background: #e0ebf5;
-  transform: translateY(-2px);
 }
